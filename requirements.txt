@@ -1,0 +1,7 @@
+PyQt6>=6.7
+psutil>=6.0
+python-nmap>=0.7.1
+scapy>=2.5
+manuf>=1.1.5
+requests>=2.32
+cryptography>=42.0

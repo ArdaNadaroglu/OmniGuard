@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=OmniGuard
+Comment=Cyber Security Operations Center
+Exec=sh -c 'cd "$(dirname "$1")" && ./launch_omniguard.sh' dummy %k
+Icon=omniguard/assets/omniguard_logo.svg
+Terminal=false
+Categories=Network;Security;System;
+StartupNotify=true

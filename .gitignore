@@ -1,0 +1,10 @@
+__pycache__/
+.pycache_test/
+.tmp/
+*.py[cod]
+.venv/
+venv/
+*.pcap
+audit_reports/
+audit_data/fim_baseline.json
+.env
